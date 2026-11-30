@@ -1,0 +1,4 @@
+name,product,version,jumbo_take,internet_reachable,trusted_clients_restricted
+hq-sms-01,sms,R81.20,100,true,false
+branch-mds-01,mds,R82,unknown,true,false
+dc-sms-02,sms,R82.10,12,true,false
