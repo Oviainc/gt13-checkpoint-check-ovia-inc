@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository carries the Check Point SmartConsole checker, built by OVIA from the CVE watch: a local, offline checker for CVE-2026-16232, the SmartConsole authentication bypass scored 9.8 by NVD, with cluster partner CVE-2026-62144. Verdicts come only from facts the operator supplies, and nothing supplied to the checker leaves the machine.
 
