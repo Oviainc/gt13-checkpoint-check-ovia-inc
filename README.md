@@ -1,5 +1,21 @@
 # GT13 Check Point Check, an OVIA original
 
+Check Check Point SmartConsole and management servers against CVE-2026-16232, the GT13 campaign authentication bypass, and partner CVE-2026-62144.
+
+Sample output, single-instance mode on an exposed instance:
+
+```text
+Instance: hq-sms-01
+CVE: CVE-2026-16232 (Check Point SmartConsole authentication bypass)
+VERDICT: EXPOSED
+HUNT: patching does not remove an actor already inside. Before
+treating the server as clean, open SmartConsole Logs & Monitor >
+Audit Logs and search for logins recorded as "Authentication
+method: application token" ...
+```
+
+Run it: `python3 gt13_checkpoint_check.py --product sms --version R81.20 --jumbo-take 100 --internet-reachable true --trusted-clients-restricted false --name hq-sms-01`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
