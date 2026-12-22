@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tout le monde, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite la technologie pour tout le monde, dans tout domaine : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 Ce dépôt contient le vérificateur Check Point SmartConsole, construit par OVIA à partir de la veille CVE : un vérificateur local et hors ligne pour CVE-2026-16232, le contournement d'authentification SmartConsole noté 9.8 par le NVD, avec le partenaire de groupe CVE-2026-62144. Les verdicts proviennent uniquement des faits fournis par l'opérateur, et rien de ce qui est fourni au vérificateur ne quitte la machine.
 
